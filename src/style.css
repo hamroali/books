@@ -1,0 +1,13 @@
+@import './styles/variables.css';
+@import './styles/toast.css';
+@import './styles/auth.css';
+@import './styles/dashboard.css';
+@import './styles/books.css';
+@import './styles/modals.css';
+@import './styles/landing.css';
+
+/* Additional global overrides */
+body {
+  margin: 0;
+  padding: 0;
+}
